@@ -31,7 +31,7 @@ include = [
 num-traits = { version = "0.2", features = ["libm"] }
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 ndarray = "0.17"
 proc-macro2 = "1.0"
 syn = { version = "3.0", features = ["full", "visit"] }
